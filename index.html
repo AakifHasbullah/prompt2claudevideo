@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>100 Kisah Teladan - video 9:16</title>
+<style>
+  :root{
+    --bg:#FFF4E0; --ink:#1F2A44; --orange:#FF8A3D; --teal:#18A999; --pink:#FF5C8A;
+    --yellow:#FFD23F; --blue:#4C7DFF; --purple:#8A5CFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter','Inter Display',sans-serif;color:var(--ink);
+    background:linear-gradient(170deg,#FFF4E0 0%,#FFE7C2 55%,#FFD9B0 100%)}
+  .blob{position:absolute;border-radius:50%;opacity:.5;filter:blur(2px)}
+  #progress{position:absolute;left:0;top:0;height:14px;background:var(--orange);width:0}
+  .scene{position:absolute;left:0;top:0;width:1080px;height:1480px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 70px;text-align:center;opacity:0}
+  .big{font-weight:900;font-size:128px;line-height:1.05;letter-spacing:-3px}
+  .mid{font-weight:800;font-size:84px;line-height:1.1;letter-spacing:-2px}
+  .small{font-weight:600;font-size:52px;line-height:1.2;color:#4a5578}
+  .row{opacity:0}
+  .hl{--c:var(--yellow);background-image:linear-gradient(var(--c),var(--c));background-repeat:no-repeat;background-position:0 90%;background-size:0% 58%;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .hl.p{--c:#FFB3C9}.hl.t{--c:#9BE6DC}.hl.o{--c:#FFC38F}
+  .book{position:relative;width:420px;height:560px;border-radius:12px 34px 34px 12px;background:linear-gradient(145deg,#FF8A3D,#FF5C8A);box-shadow:0 40px 70px rgba(31,42,68,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+  .book:before{content:"";position:absolute;left:0;top:0;bottom:0;width:36px;background:rgba(0,0,0,.18)}
+  .book .sun{width:110px;height:110px;border-radius:50%;background:var(--yellow);margin-bottom:26px;box-shadow:0 0 0 18px rgba(255,210,63,.35)}
+  .book .n{font-weight:900;font-size:150px;line-height:.9;letter-spacing:-6px}
+  .book .t1{font-weight:800;font-size:46px;letter-spacing:2px;margin-top:8px}
+  .card{display:flex;align-items:center;gap:34px;width:900px;padding:34px 44px;border-radius:44px;background:#fff;box-shadow:0 18px 40px rgba(31,42,68,.14);text-align:left;font-weight:800;font-size:50px;line-height:1.15;opacity:0}
+  .ico{flex:none;width:104px;height:104px;border-radius:34px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:64px;color:#fff}
+  .pill{width:880px;padding:40px 30px;border-radius:999px;font-weight:900;font-size:88px;color:#fff;letter-spacing:-2px;opacity:0;box-shadow:0 18px 36px rgba(31,42,68,.18)}
+  .dot{width:150px;height:150px;border-radius:50%;opacity:0}
+  .btn{margin-top:50px;padding:44px 60px;border-radius:999px;background:var(--ink);color:#fff;font-weight:900;font-size:60px;letter-spacing:-1px;box-shadow:0 20px 40px rgba(31,42,68,.35);opacity:0}
+  #cap{position:absolute;left:60px;right:60px;top:1500px;height:300px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:76px;line-height:1.2;letter-spacing:-1.5px;color:var(--ink)}
+  #cap span{padding:0 .1em;border-radius:14px;display:inline-block}
+  #cap .on{background:var(--ink);color:#fff}
+  #cap .key{color:#E8451C}
+  #cap .on.key{color:var(--yellow)}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="progress"></div>
+  <div class="blob" id="b1" style="width:520px;height:520px;background:#FFCF8A;left:-160px;top:200px"></div>
+  <div class="blob" id="b2" style="width:420px;height:420px;background:#9BE6DC;right:-140px;top:760px"></div>
+  <div class="blob" id="b3" style="width:360px;height:360px;background:#FFB3C9;left:300px;top:1180px"></div>
+
+  <!-- A: hook -->
+  <div class="scene" data-s="0" data-e="6.55">
+    <div class="small row" data-t="0.05" data-fx="pop">Pernah terfikir…</div>
+    <div class="mid row" style="margin-top:30px" data-t="0.95" data-fx="pop">bagaimana nak ajar anak tentang</div>
+    <div class="big row" style="margin-top:20px" data-t="3.25" data-fx="zoom"><span class="hl" data-t="3.3" data-fx="sweep">nilai kehidupan</span></div>
+    <div class="mid row" style="margin-top:30px" data-t="4.5" data-fx="pop">dengan cara yang</div>
+    <div class="big row" style="margin-top:10px;font-size:108px;letter-spacing:-4px;white-space:nowrap" data-t="5.5" data-fx="zoom"><span class="hl p" data-t="5.55" data-fx="sweep">menyeronokkan?</span></div>
+  </div>
+
+  <!-- B: title -->
+  <div class="scene" data-s="6.55" data-e="9.95">
+    <div class="mid row" data-t="6.65" data-fx="pop">Kenalkan</div>
+    <div class="row" style="margin-top:50px" data-t="7.3" data-fx="zoom">
+      <div class="book"><div class="sun"></div><div class="n">100</div><div class="t1">KISAH TELADAN</div></div>
+    </div>
+    <div class="mid row" style="margin-top:50px" data-t="8.3" data-fx="pop"><span class="hl" data-t="8.5" data-fx="sweep">Seratus Kisah Teladan</span></div>
+  </div>
+
+  <!-- C1: 100 stories, one per page -->
+  <div class="scene" data-s="9.95" data-e="16.45">
+    <div class="small row" data-t="10.0" data-fx="pop">Sebuah buku dengan</div>
+    <div class="row" style="font-weight:900;font-size:360px;line-height:1;letter-spacing:-14px;color:var(--orange)" data-t="10.9" data-fx="zoom"><span id="counter">0</span></div>
+    <div class="mid row" style="margin-top:-10px" data-t="12.4" data-fx="pop"><span class="hl o" data-t="12.5" data-fx="sweep">cerita menarik</span></div>
+    <div style="display:flex;align-items:center;gap:28px;margin-top:70px">
+      <div class="card" style="width:auto;padding:30px 40px;font-size:60px;justify-content:center" data-t="13.85" data-fx="slideL">1 cerita</div>
+      <div class="row" style="font-weight:900;font-size:80px" data-t="14.6" data-fx="zoom">=</div>
+      <div class="card" style="width:auto;padding:30px 40px;font-size:60px;justify-content:center" data-t="15.0" data-fx="slideR">1 muka surat</div>
+    </div>
+  </div>
+
+  <!-- C2: illustrations + lessons -->
+  <div class="scene" data-s="16.45" data-e="20.95">
+    <div class="mid row" data-t="16.55" data-fx="pop"><span class="hl p" data-t="16.7" data-fx="sweep">Ilustrasi</span><br>berwarna-warni</div>
+    <div style="display:flex;gap:26px;margin-top:60px">
+      <div class="dot" style="background:#FF5C8A" data-t="17.2" data-fx="zoom"></div>
+      <div class="dot" style="background:#FFD23F" data-t="17.4" data-fx="zoom"></div>
+      <div class="dot" style="background:#18A999" data-t="17.6" data-fx="zoom"></div>
+      <div class="dot" style="background:#4C7DFF" data-t="17.8" data-fx="zoom"></div>
+    </div>
+    <div class="mid row" style="margin-top:70px" data-t="18.55" data-fx="pop"><span class="hl t" data-t="18.65" data-fx="sweep">Pengajaran</span><br>yang mudah difahami</div>
+  </div>
+
+  <!-- D: values -->
+  <div class="scene" data-s="20.95" data-e="26.15">
+    <div class="small row" data-t="21.0" data-fx="pop">Daripada nilai seperti</div>
+    <div class="pill" style="margin-top:34px;background:var(--pink)" data-t="21.5" data-fx="slideL">Kejujuran</div>
+    <div class="pill" style="margin-top:24px;background:var(--teal)" data-t="22.55" data-fx="slideR">Persahabatan</div>
+    <div class="pill" style="margin-top:24px;background:var(--blue)" data-t="23.7" data-fx="slideL">Kerajinan</div>
+    <div class="pill" style="margin-top:24px;background:var(--purple)" data-t="25.1" data-fx="slideR">Kebijaksanaan</div>
+  </div>
+
+  <!-- E: use cases -->
+  <div class="scene" data-s="26.15" data-e="33.35">
+    <div class="mid row" style="margin-bottom:50px" data-t="26.2" data-fx="pop">Sesuai untuk</div>
+    <div class="card" data-t="27.15" data-fx="slideL"><div class="ico" style="background:var(--purple)">☾</div><div>Bacaan <span class="hl" data-t="27.9" data-fx="sweep">sebelum tidur</span></div></div>
+    <div class="card" style="margin-top:34px" data-t="28.85" data-fx="slideR"><div class="ico" style="background:var(--pink)">♥</div><div>Aktiviti bersama <span class="hl p" data-t="29.55" data-fx="sweep">ibu bapa</span></div></div>
+    <div class="card" style="margin-top:34px" data-t="31.0" data-fx="slideL"><div class="ico" style="background:var(--teal)">✎</div><div>Bahan <span class="hl t" data-t="31.55" data-fx="sweep">pembelajaran</span> di sekolah</div></div>
+  </div>
+
+  <!-- F: promise -->
+  <div class="scene" data-s="33.35" data-e="39.25">
+    <div class="big row" style="font-size:116px;white-space:nowrap" data-t="33.4" data-fx="zoom"><span style="color:var(--orange)">100</span> cerita</div>
+    <div class="big row" style="font-size:116px;margin-top:10px;white-space:nowrap" data-t="34.6" data-fx="zoom"><span style="color:var(--teal)">100</span> pengajaran</div>
+    <div class="small row" style="margin-top:70px" data-t="36.1" data-fx="pop">membentuk anak menjadi</div>
+    <div class="big row" style="margin-top:14px;font-size:92px;letter-spacing:-3px;white-space:nowrap" data-t="37.4" data-fx="zoom"><span class="hl" data-t="37.5" data-fx="sweep">insan yang lebih baik</span></div>
+  </div>
+
+  <!-- G: CTA -->
+  <div class="scene" data-s="39.25" data-e="41.2">
+    <div class="row" data-t="39.3" data-fx="zoom"><div class="book" style="width:340px;height:450px"><div class="sun" style="width:84px;height:84px"></div><div class="n" style="font-size:120px">100</div><div class="t1" style="font-size:38px">KISAH TELADAN</div></div></div>
+    <div class="btn" data-t="39.8" data-fx="pop" id="cta" style="text-align:center;line-height:1.15">Dapatkan naskhah anda<br>sekarang</div>
+  </div>
+
+  <div id="cap"></div>
+</div>
+
+<script src="assets/words.js"></script>
+<script>
+const FX={
+  pop:[{opacity:0,transform:'translateY(70px) scale(.85)'},{opacity:1,transform:'none'}],
+  zoom:[{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'scale(1)'}],
+  slideL:[{opacity:0,transform:'translateX(-260px)'},{opacity:1,transform:'none'}],
+  slideR:[{opacity:0,transform:'translateX(260px)'},{opacity:1,transform:'none'}],
+  sweep:[{backgroundSize:'0% 58%'},{backgroundSize:'100% 58%'}]
+};
+const EASE={pop:'cubic-bezier(.2,.9,.3,1.25)',zoom:'cubic-bezier(.2,.9,.3,1.4)',slideL:'cubic-bezier(.2,.9,.3,1.1)',slideR:'cubic-bezier(.2,.9,.3,1.1)',sweep:'cubic-bezier(.3,.8,.3,1)'};
+const DUR={pop:.5,zoom:.55,slideL:.55,slideR:.55,sweep:.55};
+const anims=[];
+function reg(el,kf,start,dur,easing){
+  const a=el.animate(kf,{duration:dur*1000,fill:'both',easing:easing||'linear'});
+  a.pause(); anims.push([a,start,dur]);
+}
+const scenes=[...document.querySelectorAll('.scene')];
+scenes.forEach(sc=>{
+  const s=+sc.dataset.s,e=+sc.dataset.e,d=e-s,fi=.3/d,fo=.3/d;
+  reg(sc,[{opacity:0,offset:0},{opacity:1,offset:fi},{opacity:1,offset:1-fo},{opacity:0,offset:1}],s,d);
+  sc._s=s;sc._e=e;
+});
+document.querySelectorAll('[data-t]').forEach(el=>{
+  const fx=el.dataset.fx;
+  reg(el,FX[fx],+el.dataset.t,DUR[fx],EASE[fx]);
+});
+const TOTAL=41.08;
+const KEY=/^(nilai|kehidupan|menyeronokkan|seratus|kisah|teladan|ilustrasi|pengajaran|kejujuran|persahabatan|kerajinan|kebijaksanaan|insan|naskhah|cerita)/i;
+// caption chunks: up to 4 words, break after punctuation
+const chunks=[];let cur=[];
+WORDS.forEach((w,i)=>{
+  cur.push(w);
+  const end=/[.,?]$/.test(w.w)||cur.length>=4;
+  if(end){chunks.push(cur);cur=[];}
+});
+if(cur.length)chunks.push(cur);
+chunks.forEach((c,i)=>{c.s=c[0].s; c.e=i<chunks.length-1?chunks[i+1][0].s:TOTAL;});
+const cap=document.getElementById('cap');let lastKey='';
+function renderCaption(t){
+  let ch=null;for(const c of chunks){if(t>=c.s&&t<c.e){ch=c;break;}}
+  if(!ch||t>ch[ch.length-1].e+0.6){if(lastKey!==''){cap.innerHTML='';lastKey='';}return;}
+  let ai=-1;ch.forEach((w,i)=>{if(t>=w.s)ai=i;});
+  const k=ch.s+':'+ai;if(k===lastKey)return;lastKey=k;
+  cap.innerHTML='<div>'+ch.map((w,i)=>`<span class="${i===ai?'on':''} ${KEY.test(w.w)?'key':''}">${w.w}</span>`).join(' ')+'</div>';
+}
+const ease=x=>1-Math.pow(1-x,3);
+function render(t){
+  for(const [a,s,d] of anims){a.currentTime=Math.max(0,Math.min(d,t-s))*1000;}
+  // counter 0 -> 100 while "seratus cerita" is spoken
+  const c=Math.max(0,Math.min(1,(t-11.7)/1.1));
+  document.getElementById('counter').textContent=Math.round(ease(c)*100);
+  // background drift
+  const b=(id,dx,dy,p)=>{document.getElementById(id).style.transform=`translate(${Math.sin(t*p)*dx}px,${Math.cos(t*p*.8)*dy}px)`;};
+  b('b1',60,80,.7);b('b2',70,60,.5);b('b3',90,50,.6);
+  document.getElementById('progress').style.width=(t/TOTAL*1080)+'px';
+  // CTA pulse
+  const cta=document.getElementById('cta');
+  if(t>40.4){cta.style.scale=String(1+Math.sin((t-40.4)*9)*.04);}
+  renderCaption(t);
+}
+window.render=render;window.TOTAL=TOTAL;
+render(0);
+</script>
+</body>
+</html>
