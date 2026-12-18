@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620" width="880" height="620">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFD0B8"/><stop offset="1" stop-color="#F2B9A0"/></linearGradient></defs>
+<rect width="880" height="620" fill="url(#g)"/>
+
+<rect x="0" y="0" width="880" height="420" fill="#B98B5E"/>
+<polygon points="0,60 440,-10 880,60 880,110 0,110" fill="#7A3E2A"/>
+<rect x="0" y="420" width="880" height="200" fill="#8C6A45"/>
+<rect x="300" y="170" width="280" height="250" fill="#5C3A1B" opacity=".35"/>
+<rect x="40" y="170" width="20" height="250" fill="#5C3A1B" opacity=".4"/>
+<rect x="820" y="170" width="20" height="250" fill="#5C3A1B" opacity=".4"/>
+<rect x="220" y="426" width="24" height="44" rx="6" fill="#2B3A55"/>
+<rect x="256" y="426" width="24" height="44" rx="6" fill="#2B3A55"/>
+<rect x="212" y="334" width="76" height="100" rx="22" fill="#FFD23F"/>
+<circle cx="250" cy="292" r="34" fill="#C68642"/>
+<rect x="212" y="252" width="76" height="20" rx="8" fill="#1F2A44"/>
+<rect x="222" y="232" width="56" height="28" rx="10" fill="#1F2A44"/>
+<circle cx="238" cy="288" r="4.5" fill="#1F2A44"/>
+<circle cx="262" cy="288" r="4.5" fill="#1F2A44"/>
+<path d="M238,312 Q250,302 262,312" stroke="#1F2A44" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="590" y="426" width="24" height="44" rx="6" fill="#2B3A55"/>
+<rect x="626" y="426" width="24" height="44" rx="6" fill="#2B3A55"/>
+<rect x="582" y="334" width="76" height="100" rx="22" fill="#18A999"/>
+<circle cx="620" cy="292" r="34" fill="#C68642"/>
+<circle cx="608" cy="288" r="4.5" fill="#1F2A44"/>
+<circle cx="632" cy="288" r="4.5" fill="#1F2A44"/>
+<path d="M604,304 Q620,332 636,304 Q620,314 604,304 Z" fill="#3A2A1A"/>
+<path d="M608,312 Q620,302 632,312" stroke="#1F2A44" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="430" y="120" width="220" height="64" rx="30" fill="#fff" stroke="#1F2A44" stroke-width="3"/><text x="540.0" y="162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="34" fill="#1F2A44">Kenapa?</text>
+
+</svg>

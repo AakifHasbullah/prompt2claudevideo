@@ -10,6 +10,7 @@ Sumber cerita: The Horse and the Groom (rujuk `script.md` untuk teks narasi penu
 091-kuda-dan-penjaga-kandang/
 ├── index.html          # scene, kad, caption, animasi (HTML + JS)
 ├── build_audio.py      # jana narasi + timing (perkataan, ayat, scene)
+├── make_art.py         # jana ilustrasi vektor ringkas s1-s6
 ├── render.mjs          # render frame demi frame -> MP4 (Playwright + ffmpeg)
 ├── script.md           # teks narasi, storyboard, panduan ilustrasi
 ├── assets/
@@ -17,7 +18,7 @@ Sumber cerita: The Horse and the Groom (rujuk `script.md` untuk teks narasi penu
 │   ├── words.js        # dijana: timing setiap perkataan (untuk caption)
 │   ├── timing.js       # dijana: masa scene dan ayat
 │   ├── vo/             # letak rakaman sendiri di sini (lihat bawah)
-│   └── art/            # letak ilustrasi s1.png hingga s6.png di sini
+│   └── art/            # ilustrasi s1.svg hingga s6.svg (dijana oleh make_art.py)
 └── out/                # output render (tidak di-commit, ada dalam .gitignore)
 ```
 
@@ -49,7 +50,7 @@ Timing perkataan dianggarkan ikut panjang huruf, jadi caption mungkin tersasar s
 
 ## Ganti ilustrasi
 
-Letak gambar dalam `assets/art/` dengan nama `s1.png` hingga `s6.png` (disarankan 880 x 620 px, atau nisbah yang sama). Kalau fail tiada, kotak placeholder dipaparkan dengan penerangan ilustrasi.
+Ilustrasi ada dalam `assets/art/` sebagai `s1.svg` hingga `s6.svg`, dijana oleh `make_art.py` (vektor ringkas). Ganti dengan fail sendiri menggunakan nama yang sama (PNG atau SVG, tukar `src` dalam `index.html` jika perlu, disarankan 880 x 620 px).
 
 ## Guna untuk episod lain (template)
 
