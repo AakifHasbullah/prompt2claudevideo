@@ -1,0 +1,4 @@
+out/
+assets/vo/*.espeak.wav
+assets/vo/*.norm.wav
+__pycache__/

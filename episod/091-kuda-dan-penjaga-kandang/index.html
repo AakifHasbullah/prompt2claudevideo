@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Seri 100 Kisah Teladan - 091 Kuda dan Penjaga Kandang</title>
+<style>
+  :root{
+    --bg:#FFF4E0; --ink:#1F2A44; --orange:#FF8A3D; --teal:#18A999; --pink:#FF5C8A;
+    --yellow:#FFD23F; --blue:#4C7DFF; --purple:#8A5CFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+  #stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter','Inter Display',sans-serif;color:var(--ink);
+    background:linear-gradient(170deg,#FFF4E0 0%,#FFE7C2 55%,#FFD9B0 100%)}
+  .blob{position:absolute;border-radius:50%;opacity:.5;filter:blur(2px)}
+  #progress{position:absolute;left:0;top:0;height:14px;background:var(--orange);width:0}
+  .scene{position:absolute;left:0;top:0;width:1080px;height:1460px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 70px;text-align:center;opacity:0}
+  .chip{font-weight:800;font-size:44px;letter-spacing:3px;color:#fff;background:var(--ink);padding:16px 36px;border-radius:999px;opacity:0}
+  .big{font-weight:900;font-size:124px;line-height:1.05;letter-spacing:-3px}
+  .mid{font-weight:800;font-size:76px;line-height:1.1;letter-spacing:-2px}
+  .small{font-weight:600;font-size:50px;line-height:1.2;color:#4a5578}
+  .row{opacity:0}
+  .art{position:relative;width:880px;height:620px;border-radius:44px;overflow:hidden;display:flex;align-items:center;justify-content:center;
+    background:var(--a,#FFCF8A);box-shadow:0 30px 60px rgba(31,42,68,.2);margin-top:44px}
+  .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .art .ph{font-weight:800;font-size:40px;color:rgba(31,42,68,.55);padding:0 60px;line-height:1.3}
+  .card{display:flex;align-items:center;gap:30px;width:880px;padding:28px 40px;border-radius:40px;background:#fff;box-shadow:0 18px 40px rgba(31,42,68,.14);text-align:left;font-weight:800;font-size:48px;line-height:1.15;opacity:0;margin-top:26px}
+  .ico{flex:none;width:96px;height:96px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:56px;color:#fff}
+  .pill{width:880px;padding:36px 30px;border-radius:999px;font-weight:900;font-size:76px;color:#fff;letter-spacing:-2px;opacity:0;box-shadow:0 18px 36px rgba(31,42,68,.18);margin-top:26px}
+  .hl{background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-position:0 90%;background-size:100% 58%;padding:0 .12em}
+  #cap{position:absolute;left:60px;right:60px;top:1480px;height:280px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:72px;line-height:1.2;letter-spacing:-1.5px;color:var(--ink)}
+  #cap span{padding:0 .1em;border-radius:14px;display:inline-block}
+  #cap .on{background:var(--ink);color:#fff}
+  #cap .key{color:#E8451C}
+  #cap .on.key{color:var(--yellow)}
+  #foot{position:absolute;left:0;right:0;bottom:60px;text-align:center;font-weight:700;font-size:38px;color:#4a5578;letter-spacing:1px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="progress"></div>
+  <div class="blob" id="b1" style="width:520px;height:520px;background:#FFCF8A;left:-160px;top:200px"></div>
+  <div class="blob" id="b2" style="width:420px;height:420px;background:#9BE6DC;right:-140px;top:760px"></div>
+  <div class="blob" id="b3" style="width:360px;height:360px;background:#FFB3C9;left:300px;top:1180px"></div>
+
+  <!-- INTRO -->
+  <div class="scene" data-k="intro">
+    <div class="chip row" data-n="0" data-fx="pop">SERI 100 KISAH TELADAN · 091</div>
+    <div class="big row" style="margin-top:50px" data-n="0" data-fx="zoom">Kuda dan<br>Penjaga Kandang</div>
+    <div class="small row" style="margin-top:50px" data-n="0" data-off="0.6" data-fx="pop">Nilai murni: disiplin · menjaga amanah · usaha yang bersungguh-sungguh</div>
+  </div>
+
+  <!-- S1 -->
+  <div class="scene" data-k="s1">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 1 · LADANG</div>
+    <div class="art" style="--a:#FFD9A8"><img src="assets/art/s1.png" onerror="this.remove()"><div class="ph">Ilustrasi: ladang dan kuda gagah bersama tuannya</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--orange)">1</div><div>Seekor kuda <span class="hl">gagah</span></div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--teal)">2</div><div>Dijaga <span class="hl">tuannya</span></div></div>
+  </div>
+
+  <!-- S2 -->
+  <div class="scene" data-k="s2">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 2 · PENJAGA</div>
+    <div class="art" style="--a:#C9EFE8"><img src="assets/art/s2.png" onerror="this.remove()"><div class="ph">Ilustrasi: penjaga berbual dan berehat, kandang berselerak</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--orange)">1</div><div>Tugas <span class="hl">memberi makan</span></div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--pink)">2</div><div>Lebih suka <span class="hl">berbual</span></div></div>
+  </div>
+
+  <!-- S3 -->
+  <div class="scene" data-k="s3">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 3 · KANDANG</div>
+    <div class="art" style="--a:#D8D2F5"><img src="assets/art/s3.png" onerror="this.remove()"><div class="ph">Ilustrasi: kandang kotor, kuda menunggu makanan</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--purple)">1</div><div>Kandang <span class="hl">dibersih</span> bila tuan datang</div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--blue)">2</div><div>Kuda <span class="hl">menunggu</span> makanan</div></div>
+  </div>
+
+  <!-- S4 -->
+  <div class="scene" data-k="s4">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 4 · TEGURAN</div>
+    <div class="art" style="--a:#FFC7D6"><img src="assets/art/s4.png" onerror="this.remove()"><div class="ph">Ilustrasi: tuan ladang memanggil penjaga</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--pink)">1</div><div>Tuan <span class="hl">menyedari</span> keadaan kandang</div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--orange)">2</div><div>Tugas <span class="hl">tidak dibuat</span> dengan baik</div></div>
+  </div>
+
+  <!-- S5 -->
+  <div class="scene" data-k="s5">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 5 · BERUBAH</div>
+    <div class="art" style="--a:#CFF0C9"><img src="assets/art/s5.png" onerror="this.remove()"><div class="ph">Ilustrasi: penjaga membersihkan kandang setiap pagi</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--teal)">1</div><div>Berjanji akan <span class="hl">berubah</span></div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--blue)">2</div><div>Kandang <span class="hl">bersih</span> setiap pagi</div></div>
+  </div>
+
+  <!-- S6 -->
+  <div class="scene" data-k="s6">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">ADEGAN 6 · HASILNYA</div>
+    <div class="art" style="--a:#FFF0A8"><img src="assets/art/s6.png" onerror="this.remove()"><div class="ph">Ilustrasi: kuda sihat, tuan tersenyum</div></div>
+    <div class="card" data-n="0" data-fx="slideL"><div class="ico" style="background:var(--teal)">1</div><div>Kuda kembali <span class="hl">sihat</span></div></div>
+    <div class="card" data-n="1" data-fx="slideR"><div class="ico" style="background:var(--yellow);color:var(--ink)">2</div><div>Amanah <span class="hl">dilaksanakan</span></div></div>
+  </div>
+
+  <!-- END: pengajaran -->
+  <div class="scene" data-k="end">
+    <div class="chip" data-n="0" data-fx="pop" style="opacity:0">PENGAJARAN</div>
+    <div class="mid row" style="margin-top:50px" data-n="0" data-off="0.2" data-fx="pop">Laksanakan tanggungjawab<br>walaupun tiada yang memerhati</div>
+    <div class="pill row" style="background:var(--pink)" data-n="1" data-fx="slideL">Disiplin</div>
+    <div class="pill row" style="background:var(--teal)" data-n="1" data-off="0.5" data-fx="slideR">Menjaga amanah</div>
+    <div class="pill row" style="background:var(--blue)" data-n="1" data-off="1.0" data-fx="slideL">Usaha bersungguh-sungguh</div>
+  </div>
+
+  <div id="cap"></div>
+  <div id="foot">Seri 100 Kisah Teladan · Episod 091</div>
+</div>
+
+<script src="assets/timing.js"></script>
+<script src="assets/words.js"></script>
+<script>
+const FX={
+  pop:[{opacity:0,transform:'translateY(70px) scale(.85)'},{opacity:1,transform:'none'}],
+  zoom:[{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'scale(1)'}],
+  slideL:[{opacity:0,transform:'translateX(-260px)'},{opacity:1,transform:'none'}],
+  slideR:[{opacity:0,transform:'translateX(260px)'},{opacity:1,transform:'none'}],
+};
+const EASE={pop:'cubic-bezier(.2,.9,.3,1.25)',zoom:'cubic-bezier(.2,.9,.3,1.4)',slideL:'cubic-bezier(.2,.9,.3,1.1)',slideR:'cubic-bezier(.2,.9,.3,1.1)'};
+const DUR={pop:.5,zoom:.55,slideL:.55,slideR:.55};
+const anims=[];
+function reg(el,kf,start,dur,easing){
+  const a=el.animate(kf,{duration:dur*1000,fill:'both',easing:easing||'linear'});
+  a.pause(); anims.push([a,start,dur]);
+}
+// Masa scene dan ayat datang dari timing.js (dijana oleh build_audio.py)
+const SC={};SCENES.forEach(s=>SC[s.k]=s);
+document.querySelectorAll('.scene').forEach(sc=>{
+  const {s,e}=SC[sc.dataset.k], d=e-s, fi=.3/d, fo=.3/d;
+  reg(sc,[{opacity:0,offset:0},{opacity:1,offset:fi},{opacity:1,offset:1-fo},{opacity:0,offset:1}],s,d);
+  sc._s=s;sc._e=e;
+});
+// Elemen dimunculkan bila ayat ke-n bermula (+ offset pilihan)
+document.querySelectorAll('[data-n]').forEach(el=>{
+  const k=el.closest('.scene').dataset.k;
+  const fx=el.dataset.fx;
+  const t=SENTS[k][+el.dataset.n]+(+(el.dataset.off||0));
+  reg(el,FX[fx],t,DUR[fx],EASE[fx]);
+});
+// Caption ikut perkataan (maks 4 perkataan setiap baris)
+const KEY=/^(kuda|gagah|tuan|penjaga|kandang|berubah|amanah|sihat|bersih|disiplin|bersungguh|tanggungjawab|makanan)/i;
+const chunks=[];let cur=[];
+WORDS.forEach(w=>{
+  cur.push(w);
+  const end=/[.,?!]$/.test(w.w)||cur.length>=4;
+  if(end){chunks.push(cur);cur=[];}
+});
+if(cur.length)chunks.push(cur);
+chunks.forEach((c,i)=>{c.s=c[0].s; c.e=i<chunks.length-1?chunks[i+1][0].s:TOTAL;});
+const cap=document.getElementById('cap');let lastKey='';
+function renderCaption(t){
+  let ch=null;for(const c of chunks){if(t>=c.s&&t<c.e){ch=c;break;}}
+  if(!ch||t>ch[ch.length-1].e+0.6){if(lastKey!==''){cap.innerHTML='';lastKey='';}return;}
+  let ai=-1;ch.forEach((w,i)=>{if(t>=w.s)ai=i;});
+  const k=ch.s+':'+ai;if(k===lastKey)return;lastKey=k;
+  cap.innerHTML='<div>'+ch.map((w,i)=>`<span class="${i===ai?'on':''} ${KEY.test(w.w)?'key':''}">${w.w}</span>`).join(' ')+'</div>';
+}
+function render(t){
+  for(const [a,s,d] of anims){a.currentTime=Math.max(0,Math.min(d,t-s))*1000;}
+  const b=(id,dx,dy,p)=>{document.getElementById(id).style.transform=`translate(${Math.sin(t*p)*dx}px,${Math.cos(t*p*.8)*dy}px)`;};
+  b('b1',60,80,.7);b('b2',70,60,.5);b('b3',90,50,.6);
+  document.getElementById('progress').style.width=(t/TOTAL*1080)+'px';
+  renderCaption(t);
+}
+window.render=render;window.TOTAL=TOTAL;
+render(0);
+</script>
+</body>
+</html>
